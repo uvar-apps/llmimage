@@ -10,6 +10,9 @@ Guidance for agents working in this repository.
 upstream is the sibling project `../imagegen` (Qwen-Image through an OpenAI-compatible
 gateway, default `http://127.0.0.1:8080/v1`).
 
+> New to the repo (or starting a fresh session)? Read [`HANDOFF.md`](HANDOFF.md) first — it
+> covers state, ports, invariants, gotchas and a verification checklist.
+
 ## Commands
 
 ```bash
